@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>狮子和老鼠黑暗版_暗黑寓言重述_黑暗童话舞台剧</title>
+<meta name="description" content="狮子和老鼠黑暗版：把伊索寓言改写为暗黑寓言重述，含黑暗童话剧场演出、原创配乐、亲子读本与深度解析，并附排期资讯与评论。">
+<meta name="keywords" content="狮子和老鼠黑暗版,暗黑寓言重述,黑暗童话剧场,寓言舞台剧,原创配乐,亲子读本">
+<meta name="author" content="狮子和老鼠黑暗版">
+<meta name="theme-color" content="#12161c">
+<meta property="og:title" content="狮子和老鼠黑暗版_暗黑寓言重述_黑暗童话舞台剧">
+<meta property="og:description" content="把伊索寓言改写为暗黑寓言：狮子和老鼠黑暗版以舞台剧、原创配乐与深度解析呈现弱者的反噬与同盟伦理。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#12161c;
+  --ink-2:#1a212b;
+  --ink-3:#232c38;
+  --line:#33404f;
+  --text:#e8edf3;
+  --text-2:#a9b6c4;
+  --text-3:#78889a;
+  --brand:#d8743c;
+  --brand-2:#f0a94f;
+  --accent:#5aa9a3;
+  --ok:#7fc97f;
+  --danger:#e05a5a;
+  --radius:14px;
+  --shadow:0 18px 40px rgba(0,0,0,.45);
+  --maxw:1180px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:radial-gradient(1200px 600px at 80% -10%, #1d2734 0%, var(--ink) 55%) no-repeat, var(--ink);
+  color:var(--text);
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem, var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#1a0f06;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.6rem;top:.6rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(10px);
+  background:rgba(18,22,28,.82);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;letter-spacing:.02em;color:var(--text);font-size:1.02rem}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(145deg,var(--brand),#7d3a17);color:#fff;font-size:1.05rem;
+  box-shadow:0 6px 18px rgba(216,116,60,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--ink-3);color:var(--text);
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:#2b3746}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--text-2);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--ink-3);color:var(--text);text-decoration:none}
+.site-nav a[aria-current="true"]{color:#fff;background:rgba(216,116,60,.22);border:1px solid rgba(216,116,60,.4)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(100deg, rgba(18,22,28,.96) 8%, rgba(18,22,28,.72) 52%, rgba(18,22,28,.35) 100%);
+  z-index:1;
+}
+.hero-media{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;opacity:.5;filter:saturate(.75) contrast(1.05)}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:4.2rem 0 3.6rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.16em;
+  color:var(--brand-2);text-transform:uppercase;margin:0 0 .9rem;
+  border:1px solid rgba(240,169,79,.35);padding:.28rem .7rem;border-radius:999px;background:rgba(240,169,79,.08)
+}
+h1{font-size:clamp(1.85rem,4.2vw,3rem);line-height:1.22;margin:0 0 1rem;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--brand-2)}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:var(--text-2);margin:0 0 1.7rem;max-width:44em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.35rem;border-radius:11px;
+  font-weight:600;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#b9562a);color:#fff;box-shadow:0 10px 26px rgba(216,116,60,.32)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;color:#fff;box-shadow:0 14px 32px rgba(216,116,60,.45)}
+.btn-ghost{background:rgba(255,255,255,.04);color:var(--text);border-color:var(--line)}
+.btn-ghost:hover{background:rgba(255,255,255,.09);text-decoration:none;color:#fff;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2.2rem;max-width:30rem}
+.stat{background:rgba(26,33,43,.78);border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-2);line-height:1.2}
+.stat span{font-size:.78rem;color:var(--text-3)}
+.hero-poster{
+  border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);
+  transform:rotate(1.2deg);transition:transform .35s;
+}
+.hero-poster:hover{transform:rotate(0deg) scale(1.02)}
+.hero-poster img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-poster figcaption{padding:.75rem .9rem;font-size:.8rem;color:var(--text-3);background:var(--ink-2);border-top:1px solid var(--line)}
+
+/* generic sections */
+section{padding:3.6rem 0;border-bottom:1px solid rgba(51,64,79,.55)}
+.sec-head{margin-bottom:2rem;max-width:52rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .6rem;line-height:1.3}
+.sec-head p{color:var(--text-2);margin:0}
+.kicker{font-size:.78rem;letter-spacing:.2em;color:var(--accent);text-transform:uppercase;margin:0 0 .5rem}
+
+/* cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:linear-gradient(180deg,var(--ink-2),#161d25);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.25rem;transition:transform .22s,border-color .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-4px);border-color:rgba(216,116,60,.55);box-shadow:var(--shadow)}
+.card h3{margin:.1rem 0 .55rem;font-size:1.08rem;color:#fff}
+.card p{margin:0;color:var(--text-2);font-size:.93rem}
+.tag{
+  display:inline-block;font-size:.72rem;letter-spacing:.08em;color:var(--brand-2);
+  border:1px solid rgba(240,169,79,.35);background:rgba(240,169,79,.08);
+  padding:.14rem .55rem;border-radius:999px;margin-bottom:.65rem;
+}
+
+/* pull quote */
+.quote{
+  margin:2.4rem 0 0;padding:1.3rem 1.5rem;border-left:3px solid var(--brand);
+  background:linear-gradient(90deg,rgba(216,116,60,.12),rgba(216,116,60,0));
+  border-radius:0 12px 12px 0;color:var(--text);font-size:1.02rem;
+}
+.quote cite{display:block;margin-top:.5rem;font-size:.82rem;color:var(--text-3);font-style:normal}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:start}
+.story-grid figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.story-grid figure img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s}
+.story-grid figure:hover img{transform:scale(1.04)}
+.story-grid figcaption{padding:.7rem .9rem;font-size:.8rem;color:var(--text-3);background:var(--ink-2);border-top:1px solid var(--line)}
+.story-body h3{margin:1.6rem 0 .5rem;font-size:1.1rem;color:#fff}
+.story-body p{color:var(--text-2);margin:0 0 .9rem}
+.dropcap::first-letter{
+  float:left;font-size:2.7rem;line-height:.95;padding:.15rem .5rem 0 0;color:var(--brand-2);font-weight:700;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--ink-2);color:var(--text-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.87rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{color:#fff;border-color:rgba(240,169,79,.5)}
+.chip[aria-pressed="true"]{background:rgba(216,116,60,.2);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  background:var(--ink-2);border:1px solid var(--line);color:var(--text);
+  border-radius:10px;padding:.5rem .85rem;font-size:.9rem;min-width:11rem;
+}
+.search-box input::placeholder{color:var(--text-3)}
+.search-box button{
+  background:var(--ink-3);border:1px solid var(--line);color:var(--text);border-radius:10px;
+  padding:.5rem .9rem;font-size:.9rem;cursor:pointer;
+}
+.search-box button:hover{background:#2c3948}
+.empty{display:none;color:var(--text-3);font-size:.92rem;padding:1rem 0}
+.empty.show{display:block}
+.show-grid-item.hide{display:none}
+
+/* shows */
+.show-card{display:flex;flex-direction:column;background:var(--ink-2);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .22s,border-color .22s}
+.show-card:hover{transform:translateY(-4px);border-color:rgba(90,169,163,.55)}
+.show-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.show-card .body{padding:1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.show-card h3{margin:0;font-size:1.05rem;color:#fff}
+.show-card .meta{font-size:.8rem;color:var(--text-3)}
+.show-card p{margin:0;font-size:.9rem;color:var(--text-2);flex:1}
+.show-card .foot{margin-top:.4rem;display:flex;align-items:center;gap:.6rem}
+.count{font-size:.82rem;color:var(--text-3)}
+.like-btn{
+  margin-left:auto;background:transparent;border:1px solid var(--line);color:var(--text-2);
+  border-radius:999px;padding:.34rem .8rem;font-size:.82rem;cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .2s;
+}
+.like-btn:hover{color:#fff;border-color:var(--brand)}
+.like-btn[aria-pressed="true"]{color:#ffd7b0;border-color:var(--brand);background:rgba(216,116,60,.18)}
+.like-btn[aria-pressed="true"] .heart{color:var(--brand-2);transform:scale(1.15)}
+.heart{display:inline-block;transition:transform .25s}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:var(--ink-2);border:1px solid var(--line);border-radius:12px;padding:.1rem .2rem;transition:border-color .2s;
+}
+.faq details[open]{border-color:rgba(216,116,60,.5)}
+.faq summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:600;color:var(--text);list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-size:1.05rem;transition:transform .25s}
+.faq details[open] summary::after{content:"－";transform:rotate(180deg)}
+.faq .ans{padding:0 1rem 1rem;color:var(--text-2);font-size:.93rem}
+
+/* news list */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:var(--ink-2);border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:rgba(90,169,163,.5);transform:translateX(4px)}
+.news-date{font-size:.8rem;color:var(--brand-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.news-item h3{margin:0 0 .2rem;font-size:1rem;color:#fff}
+.news-item p{margin:0;font-size:.88rem;color:var(--text-2)}
+.news-more{font-size:.82rem;color:var(--text-3);border:1px solid var(--line);border-radius:999px;padding:.2rem .6rem;cursor:pointer;background:transparent}
+.news-more:hover{color:#fff;border-color:var(--brand)}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:36rem;font-size:.92rem}
+th,td{padding:.75rem .95rem;text-align:left;border-bottom:1px solid rgba(51,64,79,.7)}
+th{background:var(--ink-3);color:var(--text);font-weight:600;font-size:.88rem}
+td{color:var(--text-2)}
+tbody tr:hover td{background:rgba(90,169,163,.07)}
+tbody tr:last-child td{border-bottom:none}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(120deg,rgba(216,116,60,.18),rgba(90,169,163,.14));
+  border:1px solid var(--line);border-radius:18px;padding:2rem;display:grid;gap:1.1rem;
+  grid-template-columns:1.3fr .7fr;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.35rem,2.4vw,1.8rem)}
+.cta-band p{margin:0;color:var(--text-2)}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 12rem;background:rgba(18,22,28,.7);border:1px solid var(--line);color:var(--text);
+  border-radius:10px;padding:.65rem .9rem;font-size:.92rem;
+}
+.cta-form input::placeholder{color:var(--text-3)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0d1116;border:1px solid var(--brand);color:var(--text);
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:linear-gradient(180deg,#0f1319,#0b0e13);border-top:1px solid var(--line);padding:3rem 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{font-size:.95rem;margin:0 0 .8rem;color:#fff}
+.site-footer p{color:var(--text-3);font-size:.88rem;margin:0 0 .5rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:var(--text-2);font-size:.88rem}
+.site-footer a:hover{color:var(--brand-2)}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(51,64,79,.7);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:var(--text-3);font-size:.8rem;
+}
+.copy-btn{
+  background:var(--ink-3);border:1px solid var(--line);color:var(--text-2);
+  border-radius:8px;padding:.32rem .7rem;font-size:.78rem;cursor:pointer;
+}
+.copy-btn:hover{color:#fff;border-color:var(--brand)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 10px 24px rgba(0,0,0,.4);z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:#e0864f}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:3rem 0 2.6rem}
+  .hero-poster{max-width:26rem;transform:none}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .story-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#161d25;border-bottom:1px solid var(--line);display:none;padding:.5rem 1rem 1rem}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.7rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1}
+  .news-item{grid-template-columns:1fr;gap:.5rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="狮子和老鼠黑暗版 首页">
+      <span class="logo-mark" aria-hidden="true">狮</span>
+      狮子和老鼠黑暗版
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">寓言缘起</a></li>
+        <li><a href="#story">暗黑叙事</a></li>
+        <li><a href="#shows">舞台与配乐</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#guide">观演指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" style="padding:0;border-bottom:1px solid var(--line)">
+    <div class="hero-media" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=1900&q=70" alt="夜色中森林里的狮子侧影，寓意为狮子和老鼠黑暗版的暗黑舞台氛围">
+    </div>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">暗黑寓言重述 · 2026 冬季档</p>
+        <h1>狮子和老鼠<em>黑暗版</em>：让弱者第一次掌握结局</h1>
+        <p class="lead">它仍是那只被困在网里的狮子，也仍是那只咬断绳结的老鼠；不同的是，绳结的来历、承诺的代价与“放过”的条件，都被改写成了另一套逻辑。狮子和老鼠黑暗版以暗黑寓言重述的语言，把一则耳熟能详的伊索寓言拆开重装，剧场、配乐、读本与解析四线并行。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shows">查看舞台与配乐</a>
+          <a class="btn btn-ghost" href="#story">先读暗黑叙事</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>4</b><span>寓言章节</span></div>
+          <div class="stat"><b>12</b><span>段原创配乐</span></div>
+          <div class="stat"><b>2026.12</b><span>冬档首演</span></div>
+        </div>
+      </div>
+      <figure class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=75" alt="暗色森林舞台灯光下的狮子与小鼠剪影，表现狮子和老鼠黑暗版的剧场视觉">
+        <figcaption>狮子和老鼠黑暗版·冬档主视觉：铁网、绳结与一束只照到鼠洞的侧光。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Origin</p>
+        <h2>一则被读轻的寓言，为什么值得重写</h2>
+        <p>伊索寓言里的狮子和老鼠，长期被当作“不要轻视小人物”的劝善故事。当它被拆解成权力、契约与反噬，故事才露出更硬的骨架：原谅从来不是无条件的赠予。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">版本对比</span>
+          <h3>三个关键改写点</h3>
+          <p>原著中狮子因“举手之劳”放走老鼠，改编版把这场释放写成一次有缺失的契约：宽恕不再是一句话，而是一笔可被索取的债。狮子和老鼠黑暗版的每一次善意，都预先标好了价格。</p>
+        </article>
+        <article class="card">
+          <span class="tag">叙事视角</span>
+          <h3>把话筒交给小鼠</h3>
+          <p>故事改由小鼠的日记体口述推进。它不感激，只是记账：哪一天被吼过，哪一餐被夺走，哪一句承诺没有兑现。所谓“报恩”，更像一次精确的回收。</p>
+        </article>
+        <article class="card">
+          <span class="tag">伦理主题</span>
+          <h3>弱者同盟的成本</h3>
+          <p>黑暗版最锋利之处不在求生，而在于弱者在获得力量后如何处置权力。狮子和老鼠黑暗版让读者意识到：救赎未必变成善意，也可能演化成另一种秩序压迫。</p>
+        </article>
+      </div>
+      <blockquote class="quote">
+        “狮子的陷阱，是用自己信仰的规则编织的；最后剪断它的，是它曾经不屑一顾的牙齿。”
+        <cite>—— 狮子和老鼠黑暗版 第四章《结》</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Narrative</p>
+        <h2>暗黑叙事：四章结构中的狮子和老鼠黑暗版</h2>
+        <p>四条线索并行，不设旁白，只用场记、配乐与拟声推进。以下四章构成完整的暗黑寓言重述结构，也是舞台剧的上下半场骨架。</p>
+      </div>
+      <div class="story-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=75" alt="夜色中山间暗调森林，作为狮子和老鼠黑暗版第一章林间契约的场景配图">
+          <figcaption>第一章《林间契约》：狮子的领地边界与小鼠的地道网络在同一片夜色里交错。</figcaption>
+        </figure>
+        <div class="story-body">
+          <h3>第一章《林间契约》</h3>
+          <p class="dropcap">夜色把草原压成一块铁板。狮子并不饥饿，它只是需要被看见；小鼠并不勇敢，它只是没有退路。两者的第一次照面并非相遇，而是一次领地边界的试探。狮子和老鼠黑暗版在这里立下第一块石碑：所有怜悯都始于权力者的一时兴起，而所有债务都不会被单方面勾销。</p>
+          <h3>第二章《绳与网》</h3>
+          <p>圈套不是猎人的胜利，而是狮子自己规则的反噬。铁网、绳索、树影，逐一收紧。黑暗版把“被困”处理成一种秩序性后果：一个靠力量管理一切的统治者，最终会被更精密的力量结构捕获。</p>
+          <h3>第三章《牙齿》</h3>
+          <p>小鼠咬绳的动作被放大成全场唯一的声音。它没有救世主的姿态，只有工序：找结点、试方向、咬断。狮子和老鼠黑暗版的张力正在于此——救援是一次冷静的技术活，不是感人的仗义。</p>
+          <h3>第四章《结》</h3>
+          <p>绳结落地之后，故事没有结束。新的契约被重新拟定，条款更细、代价更高。黑暗版的结局拒绝赎买式的温暖：强者回到座位，弱者拿走钥匙，而森林里的其他声音仍未被听见。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="shows">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Theatre &amp; Score</p>
+        <h2>舞台剧、原创配乐与读本：可筛选的演出档案</h2>
+        <p>狮子和老鼠黑暗版的内容分为三类：黑暗童话剧场、原创配乐专辑与亲子读本。使用下方标签筛选或搜索关键词，查看对应的档案卡片。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="stage" aria-pressed="false">黑暗童话剧场</button>
+        <button class="chip" data-filter="music" aria-pressed="false">原创配乐</button>
+        <button class="chip" data-filter="book" aria-pressed="false">亲子读本</button>
+        <button class="chip" data-filter="talk" aria-pressed="false">深度解析</button>
+        <div class="search-box">
+          <label class="skip" for="showSearch">搜索演出档案</label>
+          <input id="showSearch" type="search" placeholder="搜索：绳结 / 配乐 / 读本" autocomplete="off">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <p class="empty" id="emptyTip">没有找到匹配的档案，试试更换关键词，或清空搜索后查看全部内容。</p>
+
+      <div class="grid grid-3" id="showGrid">
+        <!-- stage -->
+        <article class="show-card show-grid-item" data-cats="stage" data-key="舞台剧 黑暗童话 首演 冬档 绳结">
+          <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=900&q=72" alt="黑暗童话剧场舞台上铺设的铁网与侧光，狮子和老鼠黑暗版首演现场">
+          <div class="body">
+            <span class="tag">舞台剧</span>
+            <h3>《绳结》冬档首演</h3>
+            <p class="meta">2026.12.12 · 黑匣子剧场 · 90 分钟</p>
+            <p>以狮子和老鼠黑暗版第一、二章为骨架，铁网装置从观众席上方垂落，舞台中央只留一盏可移动侧光。演员两人，道具十一件。</p>
+            <div class="foot">
+              <span class="count">已获得 <b class="num">128</b> 次推荐</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-like><span class="heart" aria-hidden="true">♥</span>推荐</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card show-grid-item" data-cats="stage" data-key="舞台剧 双人 演出 暗黑寓言 重述">
+          <img src="https://images.unsplash.com/photo-1521252659862-eec69941b071?auto=format&fit=crop&w=900&q=72" alt="双人舞台剧演出中的低饱和灯光与阴影，表现狮子和老鼠黑暗版的强弱对照">
+          <div class="body">
+            <span class="tag">舞台剧</span>
+            <h3>《牙齿》双人版</h3>
+            <p class="meta">2027.01.09 · 社区剧场 · 70 分钟</p>
+            <p>把第三章的“咬绳”动作拆成十二段重复，观众可听见绳纤维逐根断裂。暗黑寓言重述的克制处理，让救赎失去煽情外壳。</p>
+            <div class="foot">
+              <span class="count">已获得 <b class="num">86</b> 次推荐</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-like><span class="heart" aria-hidden="true">♥</span>推荐</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card show-grid-item" data-cats="music" data-key="配额 原创配乐 专辑 钢琴 环境音">
+          <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=900&q=72" alt="调音台与暗色录音室中的原创配乐录制现场，对应狮子和老鼠黑暗版配乐专辑">
+          <div class="body">
+            <span class="tag">原创配乐</span>
+            <h3>原创配乐《配额》</h3>
+            <p class="meta">12 段 · 47 分钟 · 2026.11 发行</p>
+            <p>以低频弦乐与纸纤维摩擦声构建森林底部的声音层级。狮子和老鼠黑暗版的每一段配乐对应一次权力的交接，曲目编号即章节编号。</p>
+            <div class="foot">
+              <span class="count">已获得 <b class="num">204</b> 次推荐</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-like><span class="heart" aria-hidden="true">♥</span>推荐</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card show-grid-item" data-cats="music" data-key="钟摆 声景 配乐 现场 音效">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=900&q=72" alt="现场声景演奏中的钟摆与麦克风，狮子和老鼠黑暗版现场音效演出">
+          <div class="body">
+            <span class="tag">原创配乐</span>
+            <h3>现场声景《钟摆》</h3>
+            <p class="meta">2026.12.20 · 独立音乐空间 · 55 分钟</p>
+            <p>用一台旧式钟摆、两层铁丝网与四个接触麦克风，现场生成狮子和老鼠黑暗版第四章的“结”之声音。无预录，全部实时反馈。</p>
+            <div class="foot">
+              <span class="count">已获得 <b class="num">97</b> 次推荐</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-like><span class="heart" aria-hidden="true">♥</span>推荐</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card show-grid-item" data-cats="book" data-key="亲子读本 绘本 暗黑寓言 共读">
+          <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=72" alt="摊开的绘本与暗调书页，展示狮子和老鼠黑暗版亲子读本的装帧">
+          <div class="body">
+            <span class="tag">亲子读本</span>
+            <h3>亲子读本《一齿之盟》</h3>
+            <p class="meta">112 页 · 精装 · 附导读卡 6 张</p>
+            <p>不是低龄化改写，而是保留暗黑寓言的语气，用克制的插画处理铁网与绳结。每章附一段“共读提问”，帮助家长与孩子讨论承诺与代价。</p>
+            <div class="foot">
+              <span class="count">已获得 <b class="num">156</b> 次推荐</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-like><span class="heart" aria-hidden="true">♥</span>推荐</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card show-grid-item" data-cats="talk" data-key="深度解析 讲堂 伦理 权力 弱者">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=72" alt="讲堂中讲解寓言文本的场景，对应狮子和老鼠黑暗版深度解析讲座">
+          <div class="body">
+            <span class="tag">深度解析</span>
+            <h3>讲堂《谁在收债》</h3>
+            <p class="meta">2026.12.06 · 城市书房 · 免费预约</p>
+            <p>从伊索寓言的传播史讲到当代暗黑寓言重述的叙事策略，重点讨论狮子和老鼠黑暗版如何把“报恩”改写为可计量的契约行为。</p>
+            <div class="foot">
+              <span class="count">已获得 <b class="num">73</b> 次推荐</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-like><span class="heart" aria-hidden="true">♥</span>推荐</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">News</p>
+        <h2>资讯动态：排期、制作与幕后记录</h2>
+        <p>狮子和老鼠黑暗版的制作节奏以“章节”为单位推进，每完成一章即公开一段制作记录与演出排期。</p>
+      </div>
+      <div class="news-list">
+        <div class="news-item">
+          <span class="news-date">2026.12.03</span>
+          <div>
+            <h3>冬档首演场地确认，铁网装置进入测试</h3>
+            <p>《绳结》的装置已完成承重测试，观众席上空 4.2 米处将悬挂两片可升降铁网，配合侧光形成“被捕获”的视觉框。</p>
+          </div>
+          <button class="news-more" type="button" data-more="装置测试将连续进行三次，每次保留完整记录，作为黑暗版舞台安全预案的一部分。">展开口记</button>
+        </div>
+        <div class="news-item">
+          <span class="news-date">2026.11.27</span>
+          <div>
+            <h3>配乐《配额》完成母带，末曲留白 40 秒</h3>
+            <p>末曲《结》在结尾处留出四十秒静默，用于现场演出中绳结落地的声音，狮子和老鼠黑暗版的主题由此落到具体的物理声响上。</p>
+          </div>
+          <button class="news-more" type="button" data-more="母带处理选择了较窄的动态范围，以便在剧场环境中保持低频氛围的连续性。">展开口记</button>
+        </div>
+        <div class="news-item">
+          <span class="news-date">2026.11.15</span>
+          <div>
+            <h3>亲子读本《一齿之盟》第二次校样通过</h3>
+            <p>插画确定以炭笔与网点为主，全书不使用饱和红，避免将暗黑寓言重述处理成视觉刺激。</p>
+          </div>
+          <button class="news-more" type="button" data-more="导读卡共 6 张，分别对应承诺、边界、代价、记录、同盟与收束六个讨论方向。">展开口记</button>
+        </div>
+        <div class="news-item">
+          <span class="news-date">2026.10.29</span>
+          <div>
+            <h3>讲堂《谁在收债》开放免费预约</h3>
+            <p>首场面向读者与教育工作者，讨论如何与青少年谈论狮子和老鼠黑暗版中的权力不对等与协议履行问题。</p>
+          </div>
+          <button class="news-more" type="button" data-more="每场限额 40 人，现场提供文本摘录单页与讨论提纲，结束后不设录播。">展开口记</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Guide</p>
+        <h2>观演与阅读指南</h2>
+        <p>不同入口适合不同的观众。狮子和老鼠黑暗版提供三条进入路径，按时间与年龄选择即可。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">狮子和老鼠黑暗版三条内容路径对照表</caption>
+          <thead>
+            <tr>
+              <th scope="col">入口</th>
+              <th scope="col">形式</th>
+              <th scope="col">时长</th>
+              <th scope="col">建议人群</th>
+              <th scope="col">备注</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>《绳结》冬档舞台剧</td>
+              <td>暗黑寓言重述 · 双人剧场</td>
+              <td>90 分钟</td>
+              <td>14 岁以上</td>
+              <td>含铁网装置，建议提前 15 分钟入场</td>
+            </tr>
+            <tr>
+              <td>《一齿之盟》亲子读本</td>
+              <td>绘本 · 105 页精装</td>
+              <td>约 70 分钟共读</td>
+              <td>8 岁以上</td>
+              <td>附六张共读提问卡，可分次读完</td>
+            </tr>
+            <tr>
+              <td>配乐《配额》</td>
+              <td>专辑 + 现场声景</td>
+              <td>47 分钟</td>
+              <td>全年龄</td>
+              <td>适合作为阅读背景，末段留白 40 秒</td>
+            </tr>
+            <tr>
+              <td>讲堂《谁在收债》</td>
+              <td>深度解析 · 文本讨论</td>
+              <td>60 分钟</td>
+              <td>教育工作者与家长</td>
+              <td>免费预约，现场发放讨论提纲</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.6rem">
+        <article class="card">
+          <span class="tag">阅读提示</span>
+          <h3>先读第四章，再回头</h3>
+          <p>建议先从《结》读起，再回看前三章，容易发现狮子和老鼠黑暗版里那些被刻意藏起来的伏笔：每一句宽恕，都对应一条尚未履行的条款。</p>
+        </article>
+        <article class="card">
+          <span class="tag">亲子共读</span>
+          <h3>讨论而非解释</h3>
+          <p>读本刻意不给出道德结论。家长可以先问：小鼠为什么要记住每一次羞辱？再问：狮子的放手是施舍，还是延迟付款的凭证？</p>
+        </article>
+        <article class="card">
+          <span class="tag">剧场礼仪</span>
+          <h3>允许安静，不鼓励喝彩</h3>
+          <p>演出中保留大量静默，用于绳索与纸纤维的真实声响。狮子和老鼠黑暗版的观演体验依赖这份安静，请将手机调至静音。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">FAQ</p>
+        <h2>常见问答：关于狮子和老鼠黑暗版</h2>
+        <p>以下是读者与观众最常提出的问题，点击标题即可展开。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>狮子和老鼠黑暗版和原作差别在哪里？</summary>
+          <div class="ans">原作的核心是“不要轻视弱者”，而黑暗版把重心移到承诺与代价。狮子放走小鼠不再是无成本善意，而是立下一份未明确条款的契约；小鼠救狮也不再是报恩，而是回收自己曾经失去的东西。暗黑寓言重述让善意与权力同时被审视。</div>
+        </details>
+        <details>
+          <summary>为什么把老鼠写成一直在“记账”？</summary>
+          <div class="ans">记账是一种弱者维护自身边界的方式。狮子和老鼠黑暗版让小鼠保留一种冷静的记录习惯，为了避免情绪化的宽容，也为了让最终的救援显得有来由、有依据。</div>
+        </details>
+        <details>
+          <summary>舞台剧适合带孩子看吗？</summary>
+          <div class="ans">《绳结》冬档舞台剧建议 14 岁以上观众，因为含铁网装置与持续静默段落。《一齿之盟》亲子读本更适合 8 岁以上家庭共读，插画采用炭笔与网点，不使用高饱和色。</div>
+        </details>
+        <details>
+          <summary>原创配乐《配额》为什么在结尾留 40 秒静默？</summary>
+          <div class="ans">这四十秒对应剧场中绳结落地的真实声音。狮子和老鼠黑暗版希望把“结”的处理权交给现场，而不是预先录制的音轨，因此留白既是听觉设计，也是叙事的一部分。</div>
+        </details>
+        <details>
+          <summary>“黑暗版”是否意味着暴力血腥？</summary>
+          <div class="ans">不是。这里的“黑暗”指叙事的道德灰度与结构上的压迫感，而非视觉刺激。狮子和老鼠黑暗版避免血腥描绘，重点落在规则、恐惧与契约如何运作。</div>
+        </details>
+      </div>
+
+      <div class="cta-band" style="margin-top:2.4rem">
+        <div>
+          <h2>订阅排期与章节更新</h2>
+          <p>留下邮箱，狮子和老鼠黑暗版的演出排期、读本进度与讲堂预约入口会按章节推送，不频繁打扰。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label class="skip" for="email">邮箱地址</label>
+          <input id="email" type="email" placeholder="your@email.com" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>狮子和老鼠黑暗版</h3>
+      <p>暗黑寓言重述的完整实践：从文本、舞台到声音，把一则被读轻的伊索寓言重新压回它的重量里。</p>
+      <p>站内内容围绕黑暗童话剧场、原创配乐与亲子读本持续更新。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#intro">寓言缘起</a></li>
+        <li><a href="#story">暗黑叙事</a></li>
+        <li><a href="#shows">舞台与配乐</a></li>
+        <li><a href="#news">资讯动态</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>内容入口</h3>
+      <ul>
+        <li><a href="#shows">黑暗童话剧场</a></li>
+        <li><a href="#shows">原创配乐专辑</a></li>
+        <li><a href="#shows">亲子读本</a></li>
+        <li><a href="#guide">观演指南</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联络与支持</h3>
+      <ul>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+        <li><button class="copy-btn" type="button" id="copyLink">复制本页链接</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 狮子和老鼠黑暗版 · 暗黑寓言重述内容实践</span>
+    <span>基于伊索寓言改编，文本与演出均为创作内容</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "狮子和老鼠黑暗版",
+  "alternateName": "狮子和老鼠黑暗版·暗黑寓言重述",
+  "url": "https://example.com/lion-and-mouse-dark",
+  "description": "狮子和老鼠黑暗版：暗黑寓言重述的舞台剧、原创配乐与亲子读本，包含深度解析与观演指南。",
+  "inLanguage": "zh-CN",
+  "about": {
+    "@type": "CreativeWork",
+    "name": "狮子和老鼠黑暗版",
+    "genre": "暗黑寓言重述",
+    "isFamilyFriendly": false
+  },
+  "keywords": "狮子和老鼠黑暗版,暗黑寓言重述,黑暗童话剧场,寓言舞台剧,原创配乐,亲子读本"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  if(navToggle && siteNav){
+    navToggle.addEventListener('click', function(){
+      var open = siteNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '关闭' : '菜单';
+    });
+    siteNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  }
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + current) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.show-grid-item'));
+  var searchInput = document.getElementById('showSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var cats = item.getAttribute('data-cats') || '';
+      var key = (item.getAttribute('data-key') || '') + ' ' + item.textContent.toLowerCase();
+      var catOK = (activeFilter === 'all') || cats.indexOf(activeFilter) !== -1;
+      var qOK = !q || key.toLowerCase().indexOf(q) !== -1;
+      var visible = catOK && qOK;
+      item.classList.toggle('hide', !visible);
+      if(visible) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+  if(searchBtn){
+    searchBtn.addEventListener('click', function(){
+      applyFilter();
+      var q = searchInput.value.trim();
+      toast(q ? '已按“' + q + '”筛选演出档案' : '已显示全部演出档案');
+    });
+  }
+
+  /* 点赞状态与数字变化 */
+  var likeBtns = Array.prototype.slice.call(document.querySelectorAll('[data-like]'));
+  likeBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var card = btn.closest('.show-card');
+      var numEl = card ? card.querySelector('.num') : null;
+      var n = numEl ? parseInt(numEl.textContent, 10) : 0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.lastChild.textContent = '推荐';
+        if(numEl) numEl.textContent = Math.max(0, n - 1);
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.lastChild.textContent = '已推荐';
+        if(numEl) numEl.textContent = n + 1;
+        toast('已推荐这张演出档案');
+      }
+    });
+  });
+
+  /* 资讯展开 */
+  var moreBtns = Array.prototype.slice.call(document.querySelectorAll('[data-more]'));
+  moreBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.news-item');
+      var desc = item.querySelector('p');
+      var extra = btn.getAttribute('data-more');
+      if(btn.dataset.open === '1'){
+        desc.textContent = btn.dataset.orig;
+        btn.dataset.open = '0';
+        btn.textContent = '展开口记';
+      }else{
+        btn.dataset.orig = desc.textContent;
+        desc.textContent = extra;
+        btn.dataset.open = '1';
+        btn.textContent = '收起口记';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          toast('本页链接已复制');
+        }).catch(function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        toast('当前浏览器不支持自动复制，请手动复制地址栏');
+      }
+    });
+  }
+
+  /* 订阅表单 */
+  var ctaForm = document.getElementById('ctaForm');
+  if(ctaForm){
+    ctaForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('email');
+      var v = email.value.trim();
+      if(!v || v.indexOf('@') === -1){
+        toast('请填写有效的邮箱地址');
+        email.focus();
+        return;
+      }
+      toast('订阅成功，排期更新将发送到 ' + v);
+      ctaForm.reset();
+    });
+  }
+})();
+</script>
+</body>
+</html>
