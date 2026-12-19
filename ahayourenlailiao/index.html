@@ -1,0 +1,1006 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>啊哈有人来了~啊哈_啊哈有人来了~啊哈品牌故事_啊哈有人来了~啊哈生活灵感</title>
+<meta name="description" content="啊哈有人来了~啊哈品牌官方网站，讲述啊哈有人来了~啊哈的由来、产品、活动与社区故事，提供啊哈有人来了~啊哈精选内容与参与入口。">
+<meta name="keywords" content="啊哈有人来了~啊哈,啊哈有人来了~啊哈品牌,啊哈有人来了~啊哈生活灵感">
+<meta name="author" content="啊哈有人来了~啊哈">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="啊哈有人来了~啊哈_啊哈有人来了~啊哈品牌故事_啊哈有人来了~啊哈生活灵感">
+<meta property="og:description" content="啊哈有人来了~啊哈品牌官方网站，讲述啊哈有人来了~啊哈如何让日常相见变得有意思。">
+<meta property="og:type" content="website">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=70">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-2:#2f9c92;
+  --brand-3:#a5e3d8;
+  --accent:#f2955a;
+  --ink:#1b2324;
+  --ink-2:#415055;
+  --line:#dfe8e7;
+  --bg:#f5faf9;
+  --surface:#ffffff;
+  --shadow:0 10px 30px rgba(24,64,62,.10);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-3);color:#0e2b29}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,3.2vw,2.1rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:.5em;top:.5em}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,250,249,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0}
+.logo{
+  font-weight:800;font-size:1.05rem;color:var(--brand);letter-spacing:.02em;
+  display:flex;align-items:center;gap:.5rem;flex:1 1 auto;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+.logo span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav-toggle{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--surface);border:1px solid var(--line);border-radius:10px;
+  color:var(--ink);padding:.42rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand-2)}
+.nav{display:none;width:100%;border-top:1px solid var(--line);padding:.5rem 0 .8rem}
+.nav.open{display:block}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.15rem}
+.nav a{
+  display:block;padding:.55rem .6rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-3);color:#0e2b29;text-decoration:none}
+.nav a.is-active{background:var(--brand);color:#fff}
+.header-cta{
+  display:none;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:1px solid transparent;border-radius:11px;padding:.6rem 1.05rem;
+  font-size:.92rem;font-weight:600;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,107,.28)}
+.btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--surface);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.btn-accent{background:var(--accent);color:#3a1d08}
+.btn-accent:hover{filter:brightness(1.05);color:#3a1d08;transform:translateY(-2px);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 78% -10%,rgba(165,227,216,.75),transparent 62%),
+    radial-gradient(700px 340px at 6% 20%,rgba(242,149,90,.18),transparent 60%),
+    linear-gradient(180deg,#eef8f6,#f5faf9);
+  padding:clamp(2.2rem,6vw,4.2rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;gap:1.8rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,5.2vw,3.1rem);font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:44em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.hero-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin-top:1.8rem}
+.stat{
+  background:rgba(255,255,255,.78);border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;
+}
+.stat b{display:block;font-size:1.32rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.8)}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:13px;padding:.6rem .85rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+  max-width:78%;
+}
+.hero-badge strong{display:block;color:var(--brand);font-size:.92rem}
+
+/* section base */
+section.block{padding:clamp(2.2rem,6vw,3.8rem) 0}
+.section-head{max-width:60em;margin-bottom:1.6rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--brand-2);background:rgba(47,156,146,.1);
+  padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--ink-2)}
+
+/* story */
+.story-grid{display:grid;gap:1.8rem}
+.story-media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.timeline{list-style:none;margin:1.2rem 0 0;padding:0;border-left:2px solid var(--brand-3)}
+.timeline li{position:relative;padding:0 0 1.15rem 1.3rem}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.5em;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-3);
+}
+.timeline b{color:var(--brand)}
+.timeline span{display:block;color:var(--ink-2);font-size:.92rem}
+
+/* cards / products */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:var(--surface);border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .9rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  font-family:inherit;font-size:.9rem;padding:.48rem .8rem;border-radius:10px;
+  border:1px solid var(--line);background:var(--surface);color:var(--ink);width:min(230px,52vw);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,156,146,.18)}
+.search-hint{font-size:.86rem;color:var(--ink-2);min-height:1.5em;margin:0 0 .8rem}
+.cards{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr))}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e9f3f1}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(255,255,255,.93);color:var(--brand);
+  font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.35rem;font-size:1.06rem}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem;flex:1}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.75rem}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;background:transparent;border:1px solid var(--line);
+  border-radius:999px;padding:.26rem .62rem;font-size:.8rem;font-family:inherit;color:var(--ink-2);
+  cursor:pointer;transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:rgba(242,149,90,.16);border-color:var(--accent);color:#a44d12}
+.act.saved{background:rgba(47,156,146,.14);border-color:var(--brand-2);color:var(--brand)}
+.card-meta .spacer{margin-left:auto}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:var(--surface)}
+
+/* scenes */
+.scene-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.scene{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.scene:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.scene .num{
+  width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-3),#e7f7f4);color:var(--brand);font-weight:800;margin-bottom:.8rem;
+}
+.scene h3{margin-bottom:.4rem}
+.scene p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* news */
+.news-layout{display:grid;gap:1.6rem}
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.news-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+}
+.news-item h3{font-size:1.02rem;margin-bottom:.25rem}
+.news-item time{font-size:.8rem;color:var(--brand-2);font-weight:600}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:.45rem 0 0}
+.quote{
+  background:linear-gradient(160deg,#eaf7f4,#ffffff);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.4rem;
+  box-shadow:var(--shadow);
+}
+.quote blockquote{margin:0;font-size:1.05rem;color:var(--ink);line-height:1.85}
+.quote cite{display:block;margin-top:.9rem;font-style:normal;font-size:.86rem;color:var(--ink-2)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:56em}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font-family:inherit;
+  font-size:1rem;font-weight:600;color:var(--ink);padding:.95rem 1.1rem;cursor:pointer;
+  display:flex;gap:.8rem;align-items:center;justify-content:space-between;
+}
+.faq-q:hover{background:#f0f8f7}
+.faq-q .ico{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-3);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:.8rem;transition:transform .25s,background .25s;
+}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#15524f);color:#e9faf7;
+  border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);display:grid;gap:1.2rem;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#c9ece6;margin:0}
+.cta-band .hero-actions{margin-top:.4rem}
+.cta-band .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35);color:#fff}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+
+/* footer */
+.site-footer{background:#12211f;color:#b9cfcb;padding:2.6rem 0 1.4rem;margin-top:2.5rem}
+.footer-grid{display:grid;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#b9cfcb;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#9db8b4}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fa9a5;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 8px 22px rgba(31,111,107,.35);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:all .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,18px);z-index:90;
+  background:#12211f;color:#eafaf7;padding:.68rem 1.1rem;border-radius:12px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;visibility:hidden;transition:all .28s;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,26,25,.55);z-index:95;display:none;
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--surface);border-radius:18px;max-width:520px;width:100%;
+  padding:1.5rem 1.4rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+
+/* author chip */
+.author-chip{
+  display:inline-flex;align-items:center;gap:.5rem;background:var(--surface);border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .8rem .3rem .35rem;font-size:.85rem;cursor:pointer;font-family:inherit;color:var(--ink-2);
+}
+.author-chip img{width:26px;height:26px;border-radius:50%;object-fit:cover}
+.author-chip:hover{border-color:var(--brand-2);color:var(--brand)}
+
+/* media queries */
+@media (min-width:768px){
+  .hero-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .story-grid{grid-template-columns:1.05fr 1fr;align-items:start;gap:2.2rem}
+  .news-layout{grid-template-columns:1.35fr .9fr;align-items:start;gap:2rem}
+  .cta-band{grid-template-columns:1.4fr auto;align-items:center}
+  .footer-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (min-width:1024px){
+  .hero-grid{grid-template-columns:1.08fr .92fr;gap:2.6rem}
+  .nav{display:block;width:auto;border:0;padding:0;margin-left:auto}
+  .nav ul{flex-direction:row;gap:.15rem}
+  .nav a{padding:.5rem .78rem;font-size:.92rem}
+  .nav-toggle{display:none}
+  .header-cta{display:inline-flex}
+  .header-inner{gap:1.4rem}
+  .logo{flex:0 0 auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="啊哈有人来了~啊哈 首页">
+      <span class="logo-mark" aria-hidden="true">啊哈</span>
+      <span>啊哈有人来了~啊哈</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+      <span aria-hidden="true">☰</span> 菜单
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌由来</a></li>
+        <li><a href="#scenes">相见场景</a></li>
+        <li><a href="#picks">精选内容</a></li>
+        <li><a href="#journal">社区资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与入口</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary header-cta" href="#join">加入啊哈有人来了~啊哈</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">品牌官方网站</span>
+        <h1>啊哈有人来了~啊哈，<em>让每一次相见都有回响</em></h1>
+        <p class="hero-lead">
+          啊哈有人来了~啊哈是一个围绕“人来、气来、心也来”的生活方式品牌。我们相信，门被推开的那一声“啊哈有人来了~啊哈”，是一天里最轻也最有分量的问候。在这里，你会看到我们的品牌由来、真实可参与的相见场景、被社区反复验证的精选内容，以及一份关于日常温度的长期记录。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览精选内容</a>
+          <a class="btn btn-ghost" href="#story">读品牌由来</a>
+        </div>
+        <div class="hero-stats" role="list" aria-label="品牌数据概览">
+          <div class="stat" role="listitem"><b>12 年</b><span>持续记录日常相见</span></div>
+          <div class="stat" role="listitem"><b>86 座</b><span>城市参与过线下活动</span></div>
+          <div class="stat" role="listitem"><b>4.9 分</b><span>社区内容口碑评分</span></div>
+          <div class="stat" role="listitem"><b>2.6 万+</b><span>篇啊哈有人来了~啊哈故事投稿</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=70"
+             alt="朋友们围坐在明亮的客厅里交谈，成立啊哈有人来了~啊哈为主题的相聚场景"
+             width="1200" height="800" loading="eager" decoding="async">
+        <div class="hero-badge">
+          <strong>啊哈有人来了~啊哈 · 日常见面计划</strong>
+          每周一次的小型相聚，把陌生变成熟悉，把熟悉变成习惯。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌由来</span>
+        <h2>啊哈有人来了~啊哈：从一句口头禅，到一个品牌</h2>
+        <p>“啊哈有人来了~啊哈”原本只是我们在老房子里泡茶时习惯说的一句话。门环一响，屋里的人抬头，笑一声，然后起身。后来我们发现，这句听起来轻飘飘的话，其实承载着一整套关于欢迎、在场与回应的生活哲学。</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-media">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=70"
+               alt="木质桌面上摆放着茶壶与两只茶杯，呼应啊哈有人来了~啊哈的待客日常"
+               width="1000" height="700" loading="lazy" decoding="async">
+        </div>
+        <div>
+          <p>我们并不是在造一个概念，而是在把已经存在很久的生活方式重新命名。啊哈有人来了~啊哈最初只做三件事：把门打开得早一点、把灯留得久一点、把话说得暖一点。十多年过去，品牌从一只茶壶、一本签到簿，长成了今天的社区内容平台与线下活动组织者。</p>
+          <p>关于啊哈有人来了~啊哈的命名，内部也曾有过争论。有人担心它太口语，不像品牌；但更多人认为，正是这种口气让它可亲、可感、可被复述。事实也证明，用户第一次听到这个名字，往往会先笑一下，然后问：“那我去了算不算有人来了？”这就是我们想要的反应。</p>
+          <p>品牌视觉上，我们选择了偏青的绿作为主色，呼应草木与茶杯；以暖橙作为点缀，代表灯亮起来的那一下。所有页面的取景、排版与文案，都在回答同一个问题：一个愿意被敲门的空间，应该长什么样。</p>
+          <ol class="timeline" aria-label="啊哈有人来了~啊哈发展节点">
+            <li><b>起步阶段</b><span>在老房子的客厅里，用一张长桌、一壶茶招待第一批来客。</span></li>
+            <li><b>内容阶段</b><span>把每次相见的片段记录下来，形成“啊哈有人来了~啊哈故事”的早期合集。</span></li>
+            <li><b>社区阶段</b><span>开放投稿与活动发起，形成跨城市的日常见面网络。</span></li>
+            <li><b>当前阶段</b><span>以品牌官网为核心，整合精选内容、社区资讯与参与入口。</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="scenes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">相见场景</span>
+        <h2>啊哈有人来了~啊哈发生在哪些地方</h2>
+        <p>一个品牌如果只在广告里出现，它很容易被忘记。啊哈有人来了~啊哈更愿意出现在具体的生活现场——楼道、厨房、社区活动室、周末的阳台和下班后的便利店门口。</p>
+      </div>
+      <div class="scene-grid">
+        <article class="scene">
+          <div class="num" aria-hidden="true">01</div>
+          <h3>朋友突然来访</h3>
+          <p>门一开，第一句话往往是“啊哈有人来了~啊哈”。这时候最贵的不是饭菜，而是你愿意停下手里的事，转过身的那个动作。品牌为此设计了“十分钟待客”系列内容，教你把冷茶换成热茶，把仓促的迎接变成松弛的坐下。</p>
+        </article>
+        <article class="scene">
+          <div class="num" aria-hidden="true">02</div>
+          <h3>社区里的小型聚会</h3>
+          <p>在社区活动室、共享客厅和街角空间里，啊哈有人来了~啊哈组织以六到八人为单位的小型相聚。人数少，是为了让每个人都能被听见；流程短，是为了不让聚会变成负担。</p>
+        </article>
+        <article class="scene">
+          <div class="num" aria-hidden="true">03</div>
+          <h3>家人之间的串门</h3>
+          <p>串门是中国人最熟悉的社交方式，也是最容易被忽略的情感练习。我们整理了“串门三件小事”：提前十分钟告知、带一样能在桌上分着吃的东西、离开时说清楚下次什么时候再来。</p>
+        </article>
+        <article class="scene">
+          <div class="num" aria-hidden="true">04</div>
+          <h3>新搬来的邻居</h3>
+          <p>啊哈有人来了~啊哈鼓励“主动开门”。一份手写的小卡片、一次顺手的帮忙、一场楼下的简餐，就能把“住在同一层”变成“认识彼此”。这是我们最看重的长期价值。</p>
+        </article>
+        <article class="scene">
+          <div class="num" aria-hidden="true">05</div>
+          <h3>同事之间的午后</h3>
+          <p>办公室里最难的不是开会，而是把关系从工作里解放出来。啊哈有人来了~啊哈提供一套“三十分钟午后谈话”流程，让同事在非议题的状态下彼此认识。</p>
+        </article>
+        <article class="scene">
+          <div class="num" aria-hidden="true">06</div>
+          <h3>独处之后的重新连接</h3>
+          <p>独处是必要的，但长期封闭会让人失去对声音的敏感。啊哈有人来了~啊哈的“轻轻来一次”计划，帮助那些想复出社交的人，用一个低门槛的邀约重新走进人群。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="picks">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精选内容</span>
+        <h2>啊哈有人来了~啊哈精选：可读、可用、可收藏</h2>
+        <p>下面这些内容由品牌编辑部与社区作者共同完成，围绕待客、见面、沟通与空间整理展开。你可以按分类筛选，也可以直接搜索关键词；点赞与收藏状态会在页面上保留。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="内容筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="待客" aria-pressed="false">待客</button>
+        <button class="chip" data-filter="沟通" aria-pressed="false">沟通</button>
+        <button class="chip" data-filter="空间" aria-pressed="false">空间</button>
+        <button class="chip" data-filter="社区" aria-pressed="false">社区</button>
+        <div class="search-box">
+          <label class="skip" for="pickSearch">搜索精选内容</label>
+          <input id="pickSearch" type="search" placeholder="搜索：待客 / 空间 / 见面…">
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite">共 8 条精选内容，输入关键词可实时过滤。</p>
+
+      <div class="cards" id="pickGrid">
+        <article class="card" data-cat="待客" data-kw="待客 茶 迎接 十分钟">
+          <div class="card-img">
+            <span class="card-tag">待客</span>
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=70"
+                 alt="两只茶杯与茶席，展示啊哈有人来了~啊哈的十分钟待客流程" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>十分钟待客法：让“啊哈有人来了~啊哈”有地方坐</h3>
+            <p>不追求满桌菜，只解决三个问题：杯子在哪里、椅子怎么摆、话从哪里开始。我们把多年接待经验压缩成十分钟动线。</p>
+            <div class="card-meta">
+              <span>阅读 3 分钟</span>
+              <button class="act" data-action="like" aria-pressed="false">♡ <span class="n">128</span></button>
+              <button class="act" data-action="save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="沟通" data-kw="沟通 倾听 回应 对话">
+          <div class="card-img">
+            <span class="card-tag">沟通</span>
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70"
+                 alt="四人在明亮的讨论空间交流，体现啊哈有人来了~啊哈的倾听练习" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>回应比回答更重要：一次“啊哈”如何接住人</h3>
+            <p>“啊哈有人来了~啊哈”之所以有效，是因为它先确认了对方的存在，再进入内容。本文拆解三种低成本但高质量的回应句式。</p>
+            <div class="card-meta">
+              <span>阅读 5 分钟</span>
+              <button class="act" data-action="like" aria-pressed="false">♡ <span class="n">96</span></button>
+              <button class="act" data-action="save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="空间" data-kw="空间 客厅 灯 布置 动线">
+          <div class="card-img">
+            <span class="card-tag">空间</span>
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=70"
+                 alt="暖灯下的客厅沙发与矮桌，说明啊哈有人来了~啊哈的空间整理思路" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>留一盏灯：让门口看起来像在等人</h3>
+            <p>灯光的色温、亮度与位置，决定了一个空间是否具备“可进入感”。我们用四个细节，把普通客厅调整成适合待客的样子。</p>
+            <div class="card-meta">
+              <span>阅读 4 分钟</span>
+              <button class="act" data-action="like" aria-pressed="false">♡ <span class="n">142</span></button>
+              <button class="act" data-action="save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="社区" data-kw="社区 邻居 活动 发起">
+          <div class="card-img">
+            <span class="card-tag">社区</span>
+            <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=70"
+                 alt="社区长桌边的六人小聚，呼应啊哈有人来了~啊哈的邻里活动" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>六人上线：小型邻里聚会的组织清单</h3>
+            <p>从发出邀请到收拾桌面，全程只需要两个小时。我们把流程写成可复制的清单，让发起一场聚会不再需要勇气。</p>
+            <div class="card-meta">
+              <span>阅读 4 分钟</span>
+              <button class="act" data-action="like" aria-pressed="false">♡ <span class="n">87</span></button>
+              <button class="act" data-action="save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="待客" data-kw="待客 串门 礼物 家人">
+          <div class="card-img">
+            <span class="card-tag">待客</span>
+            <img src="https://images.unsplash.com/photo-1524824267900-2fa9cbf7a506?auto=format&fit=crop&w=800&q=70"
+                 alt="桌上分装好的小点心与水果，用于啊哈有人来了~啊哈的串门伴手礼" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>串门三件小事：提前、分享、约定再见</h3>
+            <p>啊哈有人来了~啊哈不喜欢过度准备的拜访。真正让人放松的串门，是带一样能分着吃的东西，和一句明确的“下次”。</p>
+            <div class="card-meta">
+              <span>阅读 3 分钟</span>
+              <button class="act" data-action="like" aria-pressed="false">♡ <span class="n">113</span></button>
+              <button class="act" data-action="save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="沟通" data-kw="沟通 内向 社交 复出">
+          <div class="card-img">
+            <span class="card-tag">沟通</span>
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70"
+                 alt="窗边书桌与笔记本，呈现啊哈有人来了~啊哈关于独处与重新连接的记录" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>轻轻来一次：给久未出门的人一个台阶</h3>
+            <p>社交不必一次到位。啊哈有人来了~啊哈提出的“轻量参与”方案，把见面拆成到达、停留、离开三个可随时中止的动作。</p>
+            <div class="card-meta">
+              <span>阅读 5 分钟</span>
+              <button class="act" data-action="like" aria-pressed="false">♡ <span class="n">75</span></button>
+              <button class="act" data-action="save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="空间" data-kw="空间 玄关 动线 收纳">
+          <div class="card-img">
+            <span class="card-tag">空间</span>
+            <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=800&q=70"
+                 alt="入口处的挂钩与换鞋凳，体现啊哈有人来了~啊哈的玄关动线整理" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>玄关决定第一句话：把“进来吧”变成“坐一会”</h3>
+            <p>一个能放包、能换鞋、能挂外套的入口，会让客人自然往里走。空间的行为暗示，往往比一句“别客气”更有效。</p>
+            <div class="card-meta">
+              <span>阅读 3 分钟</span>
+              <button class="act" data-action="like" aria-pressed="false">♡ <span class="n">104</span></button>
+              <button class="act" data-action="save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="社区" data-kw="社区 故事 投稿 记录">
+          <div class="card-img">
+            <span class="card-tag">社区</span>
+            <img src="https://images.unsplash.com/photo-1506869640319-fe1a24fd76dc?auto=format&fit=crop&w=800&q=70"
+                 alt="几位朋友在户外合影交谈，展示啊哈有人来了~啊哈社区故事投稿场景" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <h3>投稿说明：写下那一声“啊哈有人来了~啊哈”</h3>
+            <p>我们更欢迎带细节的片段：谁来了、带了什么、说了哪句话、后来怎样。编辑部会做轻度编辑，但保留原本的语气。</p>
+            <div class="card-meta">
+              <span>阅读 2 分钟</span>
+              <button class="act" data-action="like" aria-pressed="false">♡ <span class="n">61</span></button>
+              <button class="act" data-action="save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="journal">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">社区资讯</span>
+        <h2>啊哈有人来了~啊哈社区日志与近期动态</h2>
+        <p>这里记录品牌近期的活动安排、社区投稿精选与运营侧的小更新。信息会持续补充，欢迎在页面底部订阅更新提示。</p>
+      </div>
+      <div class="news-layout">
+        <ul class="news-list">
+          <li class="news-item">
+            <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+            <h3>冬季“暖灯计划”在十二座城市同步发起</h3>
+            <p>从 12 月中旬起，啊哈有人来了~啊哈将联合本地空间发起暖灯计划，参与者在门口留一盏灯、在小卡片上写一句欢迎语，并邀请一位久未联系的邻居或朋友上门喝茶。</p>
+          </li>
+          <li class="news-item">
+            <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+            <h3>社区投稿精选集《有人来了》第二辑完成编校</h3>
+            <p>本辑共收录 46 篇短故事，主题聚焦“第一次主动敲门”和“久别重逢”。编辑部表示，所有入选故事均保留作者原有口吻，只做必要的标点与语序整理。</p>
+          </li>
+          <li class="news-item">
+            <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+            <h3>品牌官网新增精选内容筛选与收藏功能</h3>
+            <p>为了降低查找成本，啊哈有人来了~啊哈在官网加入分类筛选、关键词搜索与收藏标记，读者可以在同一页面完成浏览、收藏与回顾，无需跳转多个页面。</p>
+          </li>
+          <li class="news-item">
+            <time datetime="2026-10-28">2026 年 10 月 28 日</time>
+            <h3>“六人长桌”试点活动在社区活动室落地</h3>
+            <p>试点采用固定时长与固定人数的组织方式，两小时内完成破冰、交流与收尾。参与者反馈，最有价值的环节是离开前各自说一句下次见面的时间。</p>
+          </li>
+          <li class="news-item">
+            <time datetime="2026-10-15">2026 年 10 月 15 日</time>
+            <h3>《十分钟待客法》内容包向社区作者开放引用</h3>
+            <p>品牌编辑部把十年沉淀的待客流程整理成可引用内容包，包含清单、句式与动线建议，供社区作者与活动发起人免费取用。</p>
+          </li>
+        </ul>
+        <aside class="quote" aria-label="品牌寄语">
+          <span class="eyebrow">品牌寄语</span>
+          <blockquote>
+            “我们不鼓励把待客变成表演。一个空间最动人的地方，是有人推门进来时，你不慌不忙地转过身，说一句：啊哈有人来了~啊哈。剩下的，茶会自己热，话会自己长。”
+          </blockquote>
+          <cite>——啊哈有人来了~啊哈 品牌编辑部</cite>
+          <div style="margin-top:1rem">
+            <button class="author-chip" id="authorBtn">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=70"
+                   alt="啊哈有人来了~啊哈编辑部主理人头像" width="26" height="26" loading="lazy">
+              查看编辑说明
+            </button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于啊哈有人来了~啊哈，你可能想知道</h2>
+        <p>以下问题来自社区留言。点击任意问题可展开答案，再次点击收起。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>“啊哈有人来了~啊哈”这个名字有什么特别含义？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>它记录的是一个非常具体的瞬间：门被敲响，屋里的人抬头，声音先于身体做出反应。我们把这句口头禅保留下来，是希望品牌始终站在“迎接"这一侧，而不是“展示”这一侧。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>参与啊哈有人来了~啊哈的活动需要收费吗？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>社区型小型相聚以免费或成本分摊为原则，费用只覆盖场地与茶点。品牌不通过活动本身盈利，相关安排会在活动发起时公开说明。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>我非常内向，适合参加吗？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>适合。啊哈有人来了~啊哈的规则里没有轮番自我介绍，也没有强制发言。你可以选择先旁观，离开也无需解释。“轻轻来一次”计划就是为这种情况设计的。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>我想投稿一个故事，需要写得很长吗？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>三百字到八百字就足够。我们更看重细节与语气，而不是篇幅。如果故事里有具体的一句话、一样食物或一个动作，它通常就成立了一半。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>如何在我所在的城市发起一场啊哈有人来了~啊哈活动？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>你可以先确定一个可容纳六人的空间，再按照官网的“六人上线”清单准备流程，最后通过页面底部的参与入口提交活动信息，我们会提供内容包与流程建议。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#d6f5f0">参与入口</span>
+          <h2>让下一次相见，从一句“啊哈有人来了~啊哈”开始</h2>
+          <p>你可以投稿一段故事、报名参与本地小聚，或只是把这页分享给那个你很久没见的人。啊哈有人来了~啊哈相信，关系的修复往往始于一次不完美的邀约。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-accent" id="joinBtn">我要参与</button>
+          <button class="btn btn-ghost" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>啊哈有人来了~啊哈</h3>
+        <p>一个围绕迎接、回应与日常温度的生活方式品牌。我们记录每一次门被推开的瞬间，也把方法写成别人可以用上的内容。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">品牌由来</a></li>
+          <li><a href="#scenes">相见场景</a></li>
+          <li><a href="#picks">精选内容</a></li>
+          <li><a href="#journal">社区资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">投稿与报名</a></li>
+          <li><a href="#picks">收藏与回顾</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本页</h3>
+        <p>本页内容由啊哈有人来了~啊哈品牌编辑部整理，用于介绍品牌理念、精选内容与社区参与方式。</p>
+        <p>更新日期：2026 年 12 月 3 日</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 啊哈有人来了~啊哈 · 品牌官方网站</span>
+      <span>啊哈有人来了~啊哈 —— 让每一次相见都有回响</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">参与啊哈有人来了~啊哈</h3>
+    <p id="modalBody">感谢你的兴趣。你可以选择以下任一方式参与：投稿一段与相见有关的短故事；报名本地六人小聚；或申请成为社区活动发起人。提交后品牌编辑部会在三个工作日内回复。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose">稍后再说</button>
+      <button class="btn btn-primary" id="modalOk">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"啊哈有人来了~啊哈",
+  "alternateName":"啊哈有人来了~啊哈品牌",
+  "slogan":"让每一次相见都有回响",
+  "description":"啊哈有人来了~啊哈是一个围绕迎接、回应与日常温度的生活方式品牌，提供精选内容、社区资讯与线下小型相见活动。",
+  "url":"https://www.ahab-renlai.example/",
+  "foundingDate":"2014",
+  "areaServed":"中国",
+  "keywords":"啊哈有人来了~啊哈,啊哈有人来了~啊哈品牌,啊哈有人来了~啊哈生活灵感"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"啊哈有人来了~啊哈 品牌官方网站",
+  "url":"https://www.ahab-renlai.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.ahab-renlai.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle && navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  primaryNav && primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 1024){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(primaryNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  function markActive(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', markActive, {passive:true});
+  markActive();
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 卡片筛选与搜索 ---------- */
+  var grid = document.getElementById('pickGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('pickSearch');
+  var searchHint = document.getElementById('searchHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-kw') + ' ' + card.textContent).toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = grid.querySelector('.empty');
+    if(old) old.remove();
+    if(visible === 0){
+      var d = document.createElement('div');
+      d.className = 'empty';
+      d.textContent = '没有找到匹配的内容，试试“待客”“空间”或“沟通”。';
+      grid.appendChild(d);
+      searchHint.textContent = '当前无匹配结果，请调整关键词。';
+    }else{
+      searchHint.textContent = '当前显示 ' + visible + ' 条精选内容' + (kw ? '（关键词：' + kw + '）' : '') + '。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput && searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    var action = btn.getAttribute('data-action');
+    if(action === 'like'){
+      var numEl = btn.querySelector('.n');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      if(liked) showToast('已点赞，这条啊哈有人来了~啊哈内容记下了');
+    }
+    if(action === 'save'){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏，可在本页回顾' : '已取消收藏');
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    openModal('加入啊哈有人来了~啊哈',
+      '感谢你愿意成为“有人来了”的那一位。请准备：一个真实的相见片段（300 字内）、你希望被称呼的名字，以及可参与的城市。品牌编辑部会在三个工作日内与你联系，并附上活动流程与内容引用说明。');
+  });
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('关于啊哈有人来了~啊哈品牌编辑部',
+      '编辑部由三名内容编辑与两名社区协调人组成，负责筛选社区投稿、维护精选内容与撰写活动流程。我们坚持逐篇人工编校，保留作者原本的语气与细节；对涉及隐私的真实姓名与地址，一律做匿名处理。');
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', function(){
+    closeModal();
+    showToast('已记录你的意向，期待你的到来');
+  });
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快分享给朋友吧');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，快分享给朋友吧'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
