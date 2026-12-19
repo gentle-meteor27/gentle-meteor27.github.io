@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文字幕中文字摹四季_四季主题字幕样式的排版表达_字幕设计</title>
+<meta name="description" content="中文字幕中文字摹四季，围绕春樱、夏汐、秋檀、冬霜四个主题，呈现字幕样式示意、季节字幕排版逻辑与可复用的字幕对照样例。">
+<meta name="keywords" content="中文字幕,中文摹字,四季,字幕样式,季节字幕,字幕排版">
+<meta property="og:title" content="中文字幕中文字摹四季 · 四季主题字幕样式的排版表达">
+<meta property="og:description" content="用春樱、夏汐、秋檀、冬霜四组主题，展示中文字幕的字形摹写、字号节奏与时间轴对照。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="data:text/css,">
+<style>
+:root{
+  --ink:#1a2233;
+  --ink-2:#3b4761;
+  --muted:#5d6a84;
+  --bg:#f6f8fb;
+  --surface:#ffffff;
+  --line:#dde3ee;
+  --brand:#2f6df6;
+  --brand-2:#0ea5a5;
+  --spring:#f4a6b8;
+  --summer:#5ec8d8;
+  --autumn:#d98743;
+  --winter:#8fa8c8;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(26,34,51,.08);
+  --shadow-hover:0 18px 44px rgba(26,34,51,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+::selection{background:#cfe0ff;color:#12213f}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:auto}
+.skip:focus{left:1rem;top:1rem;z-index:99;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:8px}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;flex:none;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:14px;height:14px;border-radius:50%;
+  background:conic-gradient(var(--spring),var(--summer),var(--autumn),var(--winter),var(--spring));
+  box-shadow:0 0 0 3px rgba(47,109,246,.12);
+}
+nav.main{margin-left:auto}
+.nav-toggle{
+  display:none;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--ink);
+}
+nav.main ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;align-items:center;flex-wrap:wrap;
+}
+nav.main a{
+  display:inline-block;padding:.5rem .75rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:background .2s,color .2s;
+}
+nav.main a:hover{background:#eef3ff;color:var(--brand);text-decoration:none}
+nav.main a:focus-visible{background:#eef3ff}
+.search-box{position:relative;flex:none}
+.search-box input{
+  width:12rem;max-width:100%;padding:.5rem .8rem .5rem 2rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:.9rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,109,246,.14);outline:none}
+.search-box .ico{position:absolute;left:.7rem;top:50%;transform:translateY(-50%);font-size:.85rem;color:var(--muted)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 12% -10%,rgba(244,166,184,.35),transparent 60%),
+    radial-gradient(900px 420px at 88% 0%,rgba(94,200,216,.32),transparent 60%),
+    linear-gradient(180deg,#fbfdff,#f1f5fc);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);
+  align-items:center;padding:clamp(2.2rem,6vw,4.5rem) 0;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.84rem;font-weight:600;
+  color:var(--brand);background:#e8f0ff;border:1px solid #d3e2ff;
+  padding:.3rem .8rem;border-radius:999px;letter-spacing:.04em;
+}
+h1{
+  font-size:clamp(1.85rem,4.6vw,3rem);line-height:1.25;margin:1rem 0 .8rem;
+  letter-spacing:-.01em;font-weight:800;
+}
+h1 .accent{
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--muted);max-width:36em;margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:11px;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(47,109,246,.28)}
+.btn-primary:hover{background:#2459d6;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:2rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;line-height:1.2;color:var(--ink)}
+.stat span{font-size:.86rem;color:var(--muted)}
+.hero-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;box-shadow:var(--shadow);
+}
+.hero-card img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.86rem;color:var(--muted);padding:.7rem .3rem .2rem}
+.subtitle-demo{
+  margin-top:.8rem;background:#0f1729;border-radius:10px;padding:.9rem 1rem;color:#e8eeff;
+  font-size:.95rem;letter-spacing:.02em;text-align:center;font-weight:600;
+  border-left:4px solid var(--spring);
+}
+
+/* ---------- Section base ---------- */
+section{padding:clamp(2.4rem,6vw,4.5rem) 0}
+.sec-head{max-width:48rem;margin-bottom:2rem}
+.sec-head .tag{
+  font-size:.82rem;font-weight:700;letter-spacing:.12em;color:var(--brand-2);text-transform:uppercase;
+}
+h2{font-size:clamp(1.4rem,3vw,2rem);margin:.5rem 0 .7rem;line-height:1.3;font-weight:800}
+h3{font-size:1.12rem;margin:0 0 .5rem;font-weight:700;line-height:1.45}
+.sec-head p{color:var(--muted);margin:0}
+.alt{background:linear-gradient(180deg,#ffffff,#f4f7fc)}
+
+/* ---------- Season tabs + cards ---------- */
+.filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+  padding:.5rem 1.05rem;border-radius:999px;font-size:.92rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-selected="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,109,246,.25)}
+.cards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));
+  gap:1.3rem;
+}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  position:relative;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c9d8fb}
+.card.hidden{display:none}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .badge{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(255,255,255,.92);
+  color:var(--ink);font-size:.76rem;font-weight:700;padding:.25rem .65rem;border-radius:999px;
+  border:1px solid var(--line);
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body p{margin:0;color:var(--muted);font-size:.94rem}
+.card-meta{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.meta-tag{
+  font-size:.78rem;font-weight:700;padding:.18rem .55rem;border-radius:6px;
+  background:#eef4ff;color:var(--brand);
+}
+.meta-tag.s2{background:#e6f7f7;color:#0b7f7f}
+.meta-tag.s3{background:#fdf0e3;color:#a85f18}
+.meta-tag.s4{background:#eaf0f9;color:#47688f}
+.act{
+  margin-left:auto;display:flex;gap:.4rem;align-items:center;
+}
+.like-btn,.fav-btn,.copy-btn{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+  border-radius:8px;padding:.3rem .6rem;font-size:.82rem;display:inline-flex;align-items:center;gap:.32rem;
+  transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:#ffe9ee;border-color:#f5a6b8;color:#c0335b}
+.fav-btn.saved{background:#fff4dd;border-color:#e0b06a;color:#96661a}
+.copy-btn.copied{background:#e6f7f0;border-color:#8fd4b4;color:#147a55}
+
+/* ---------- Timeline / rhythm ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.steps li{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:1rem 1.1rem;display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:start;
+  transition:border-color .2s,box-shadow .2s;
+}
+.steps li:hover{border-color:#c9d8fb;box-shadow:var(--shadow)}
+.steps .num{
+  width:34px;height:34px;flex:none;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;font-size:.95rem;
+}
+.steps p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* ---------- Data table ---------- */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f2f6fd;color:var(--ink-2);font-weight:700;font-size:.88rem}
+tbody tr:hover{background:#f8fbff}
+tbody tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;color:var(--ink)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+details{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:0;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#c9d8fb;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:1rem 1.1rem;font-weight:600;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";font-size:1.3rem;color:var(--brand);font-weight:700;line-height:1;
+  transition:transform .2s;
+}
+details[open] summary::after{content:"–"}
+details .answer{padding:0 1.1rem 1.1rem;color:var(--muted);font-size:.95rem}
+details .answer p{margin:0 0 .6rem}
+details .answer p:last-child{margin-bottom:0}
+
+/* ---------- Notes / testimonial ---------- */
+.note-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1.2rem}
+.note{
+  background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.15rem 1.2rem;
+}
+.note.a{border-left-color:var(--spring)}
+.note.b{border-left-color:var(--summer)}
+.note.c{border-left-color:var(--autumn)}
+.note.d{border-left-color:var(--winter)}
+.note p{margin:.4rem 0 .8rem;color:var(--muted);font-size:.94rem}
+.note .who{font-size:.84rem;font-weight:700;color:var(--ink-2)}
+.note .who span{font-weight:400;color:var(--muted)}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,#1b2947,#26406b);
+  color:#eaf1ff;border-radius:calc(var(--radius) + 4px);
+  padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.4rem;align-items:center;
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:#c3d0e8;margin:0;max-width:34em}
+.cta .btn-primary{background:#fff;color:#1b2947;box-shadow:0 10px 26px rgba(0,0,0,.22)}
+.cta .btn-primary:hover{background:#e8efff;color:#12213f}
+
+/* ---------- Toast / Top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1a2233;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:var(--surface);color:var(--brand);
+  display:grid;place-items:center;font-size:1.1rem;z-index:70;box-shadow:var(--shadow);
+  opacity:0;transform:translateY(10px);pointer-events:none;transition:all .25s;
+}
+#toTop.show{opacity:1;transform:translateY(0);pointer-events:auto}
+#toTop:hover{background:var(--brand);color:#fff}
+
+/* ---------- Footer ---------- */
+footer.site{
+  background:#131c2e;color:#aebbd4;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:2rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer.site a{color:#aebbd4}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.92rem}
+.foot-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:9.5rem}
+}
+@media (max-width:768px){
+  .nav-inner{flex-wrap:wrap;padding:.5rem 0}
+  .nav-toggle{display:inline-block;margin-left:auto;order:3}
+  nav.main{order:4;flex-basis:100%;margin-left:0;display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;align-items:stretch;gap:.2rem;padding:.4rem 0 .6rem}
+  nav.main a{padding:.6rem .8rem;border-radius:10px;background:#f4f7fc}
+  .search-box{order:2;flex:1 1 auto;min-width:0}
+  .search-box input{width:100%}
+  .logo{order:1}
+  .hero-stats{gap:1.2rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  .card:hover{transform:none}
+  .card-body{padding:.9rem 1rem 1.1rem}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .hero-actions .btn{width:100%;text-align:center}
+  .filters{gap:.4rem}
+  .chip{padding:.42rem .85rem;font-size:.86rem}
+  .table-wrap{border-radius:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>中文字幕中文字摹四季</a>
+    <div class="search-box">
+      <span class="ico" aria-hidden="true">🔍</span>
+      <input id="search" type="search" placeholder="搜索季节字幕…" aria-label="搜索季节主题字幕条目">
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#seasons">四季主题</a></li>
+        <li><a href="#rhythm">字号节奏</a></li>
+        <li><a href="#table">参数对照</a></li>
+        <li><a href="#notes">观察笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">参与</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">中文字幕 · 中文摹字 · 四季主题</span>
+      <h1>把<span class="accent">四季</span>写进每一行中文摹字，让字幕有了呼吸</h1>
+      <p class="lead">中文字幕中文字摹四季，是一组以季节为线索的字幕样式研究：用春樱的轻、夏汐的亮、秋檀的厚、冬霜的净，去对应不同情绪段落里的中文摹字节奏。四组样式都给出可直接复用的字号、行距、停顿与时间轴样例，方便字幕与后期同学在自己的项目里对照着改动。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#seasons">查看四组主题</a>
+        <a class="btn btn-ghost" href="#faq">先看常见问题</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>4</b><span>季节主题</span></div>
+        <div class="stat"><b>16</b><span>可复用样例</span></div>
+        <div class="stat"><b>6</b><span>节奏参数维度</span></div>
+        <div class="stat"><b>3</b><span>字幕安全边距方案</span></div>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="影院银幕与中文字幕字幕排版的四季主题示意画面" loading="eager" decoding="async">
+      <figcaption>字幕不只是把话说完，也要把季节的空气感交代清楚。</figcaption>
+      <div class="subtitle-demo">春樱落笔 · 夏汐涌字 · 秋檀沉墨 · 冬霜留白</div>
+    </figure>
+  </div>
+</section>
+
+<section id="seasons" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">01 / 四季主题</span>
+      <h2>四组中文字幕中文摹字四季样式</h2>
+      <p>每一组样式都包含字形摹写、节奏停顿与画面配合三个部分。可以按季节筛选，也可以直接在搜索框里输入“秋”或“留白”找到对应条目。</p>
+    </div>
+
+    <div class="filters" role="tablist" aria-label="按季节筛选">
+      <button class="chip active" data-filter="all" aria-selected="true" role="tab">全部</button>
+      <button class="chip" data-filter="spring" aria-selected="false" role="tab">春樱</button>
+      <button class="chip" data-filter="summer" aria-selected="false" role="tab">夏汐</button>
+      <button class="chip" data-filter="autumn" aria-selected="false" role="tab">秋檀</button>
+      <button class="chip" data-filter="winter" aria-selected="false" role="tab">冬霜</button>
+    </div>
+
+    <div class="cards" id="cardGrid">
+      <article class="card" data-cat="spring" data-title="春樱 轻落笔 摹字节奏 开场字幕">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=900&q=70" alt="春日樱花枝头特写，对应中文字幕春樱主题的字幕样式" loading="lazy" decoding="async">
+          <span class="badge">春樱</span>
+        </div>
+        <div class="card-body">
+          <h3>春樱 · 轻落笔的开场字幕</h3>
+          <p>春樱样式的重点在“轻”。字形摹写偏细，描边减薄，字幕出现时带一点从下向上的位移，像花瓣被风托起。适合开场交代时间与地点的短句，单行不超过十四个字，行距上放 1.35 倍，给画面留出呼吸。</p>
+          <div class="card-meta">
+            <span class="meta-tag">开场</span><span class="meta-tag">细字形</span>
+            <div class="act">
+              <button class="like-btn" data-count="46">👍 <span class="n">46</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="copy-btn">⧉ 复制</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="spring" data-title="春樱 转场对白 摹字间距 花雨">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=70" alt="春日花雨中的街景，用于展示中文摹字四季转场字幕" loading="lazy" decoding="async">
+          <span class="badge">春樱</span>
+        </div>
+        <div class="card-body">
+          <h3>春樱 · 转场对白的间距处理</h3>
+          <p>当花雨画面与对白叠加时，字幕需要主动让位。春樱组给出的方案是把字距放宽 2%，右侧留出 12% 的安全区，避免落在花瓣最密的位置。摹字时保留笔画末端的轻微断口，让文字看起来不被背景吞掉。</p>
+          <div class="card-meta">
+            <span class="meta-tag s2">转场</span><span class="meta-tag">间距 2%</span>
+            <div class="act">
+              <button class="like-btn" data-count="38">👍 <span class="n">38</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="copy-btn">⧉ 复制</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="summer" data-title="夏汐 高亮 字幕 亮度 对比">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70" alt="夏日海滩与浪花，对应中文字幕夏汐主题的高亮字幕" loading="lazy" decoding="async">
+          <span class="badge">夏汐</span>
+        </div>
+        <div class="card-body">
+          <h3>夏汐 · 高亮场的对比策略</h3>
+          <p>夏天的画面亮，字幕最容易“糊”在背景里。夏汐样式把字重提到 Medium，描边改成低透明度的深青，外加一层很轻的外发光，保证在沙滩、水面、阳光草地上都能读清。字幕停留时间按每秒四个半字计算，比常规略短。</p>
+          <div class="card-meta">
+            <span class="meta-tag s2">高亮场</span><span class="meta-tag">外发光</span>
+            <div class="act">
+              <button class="like-btn" data-count="52">👍 <span class="n">52</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="copy-btn">⧉ 复制</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="summer" data-title="夏汐 快节奏 台词 摹字 断句">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夏日傍晚山间水汽，用于展示夏汐主题字幕断句节奏" loading="lazy" decoding="async">
+          <span class="badge">夏汐</span>
+        </div>
+        <div class="card-body">
+          <h3>夏汐 · 快节奏台词的断句</h3>
+          <p>对话密集时，中文摹字要替观众做断句。夏汐组把长句拆成两行，第二行略微右移，形成流动感；每句末尾保留两个字的停顿时长，让下一句进来时不至于挤压。断句点优先放在“的、了、着”之后，读起来更顺。</p>
+          <div class="card-meta">
+            <span class="meta-tag">断句</span><span class="meta-tag">右移 6%</span>
+            <div class="act">
+              <button class="like-btn" data-count="41">👍 <span class="n">41</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="copy-btn">⧉ 复制</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="autumn" data-title="秋檀 沉墨 厚重 叙事字幕">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1507371341162-763b5e419408?auto=format&fit=crop&w=900&q=70" alt="秋日暖色树林，对应中文字幕秋檀主题的厚重叙事字幕" loading="lazy" decoding="async">
+          <span class="badge">秋檀</span>
+        </div>
+        <div class="card-body">
+          <h3>秋檀 · 沉墨式的叙事字幕</h3>
+          <p>秋檀是四组里最“重”的。字重用 Semibold，颜色偏暖，摹字时保留笔锋的顿挫，像木质纹理。它适合回忆、旁白与独白段落，字幕出现可以做淡入加轻微缩放，速度压到 0.6 秒，让观众有时间跟着情绪走。</p>
+          <div class="card-meta">
+            <span class="meta-tag s3">旁白</span><span class="meta-tag">淡入 0.6s</span>
+            <div class="act">
+              <button class="like-btn" data-count="64">👍 <span class="n">64</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="copy-btn">⧉ 复制</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="autumn" data-title="秋檀 长句 分行 摹字 留白">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=70" alt="秋季田野长镜头，展示中文摹字秋檀样式的分行留白" loading="lazy" decoding="async">
+          <span class="badge">秋檀</span>
+        </div>
+        <div class="card-body">
+          <h3>秋檀 · 长句分行与留白</h3>
+          <p>长旁白容易把画面压满。秋檀组规定每屏最多两行，行距 1.5 倍，且第二行字数比第一行少两到三个字，形成自然的收束。摹字时刻意在字与字之间留出少量空隙，让整块字幕有重量但不闷。</p>
+          <div class="card-meta">
+            <span class="meta-tag s3">留白</span><span class="meta-tag">行距 1.5</span>
+            <div class="act">
+              <button class="like-btn" data-count="47">👍 <span class="n">47</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="copy-btn">⧉ 复制</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="winter" data-title="冬霜 冷调 留白 极简字幕">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=900&q=70" alt="冬日雪原与远山，对应中文字幕冬霜主题的极简留白字幕" loading="lazy" decoding="async">
+          <span class="badge">冬霜</span>
+        </div>
+        <div class="card-body">
+          <h3>冬霜 · 冷调极简的留白</h3>
+          <p>冬霜组删掉了几乎所有装饰。字色取冷白，描边降到极淡，字幕位置下移 2%，让人物与雪景占据视觉中心。中文摹字在这里只保留骨架笔画，不追求完整笔锋，远看像呼吸，近看像印刷。</p>
+          <div class="card-meta">
+            <span class="meta-tag s4">极简</span><span class="meta-tag">下移 2%</span>
+            <div class="act">
+              <button class="like-btn" data-count="55">👍 <span class="n">55</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="copy-btn">⧉ 复制</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="winter" data-title="冬霜 静默 长停顿 摹字 时间轴">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1418985991508-e47386d96a71?auto=format&fit=crop&w=900&q=70" alt="雪中木屋灯光，展示冬霜主题字幕的长停顿时间轴" loading="lazy" decoding="async">
+          <span class="badge">冬霜</span>
+        </div>
+        <div class="card-body">
+          <h3>冬霜 · 长停顿与时间轴</h3>
+          <p>静默镜头需要字幕主动缩短，把空白还给画面。冬霜组在长时间无对白的段落里，把字幕压缩到三到六个字，出现后停留两秒再淡出，中间约留三秒完全空白。这种留白本身，就是四季主题里最像冬天的表达。</p>
+          <div class="card-meta">
+            <span class="meta-tag s4">长停顿</span><span class="meta-tag">淡出 2s</span>
+            <div class="act">
+              <button class="like-btn" data-count="43">👍 <span class="n">43</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="copy-btn">⧉ 复制</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="rhythm">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">02 / 字号节奏</span>
+      <h2>从摹字到出屏：四步把季节写进字幕</h2>
+      <p>无论选哪一组季度样式，中文字幕的落地都可以拆成四步。四步之间的先后顺序比参数本身更重要，顺序对了，样式的季节感才成立。</p>
+    </div>
+    <div class="split">
+      <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1100&q=70" alt="后期剪辑台与监视器画面，展示中文字幕字形摹写与时间轴校对" loading="lazy" decoding="async">
+      <ol class="steps">
+        <li>
+          <span class="num">1</span>
+          <div>
+            <h3>确定情绪，再选季节</h3>
+            <p>先判断这一段是轻还是重、是快还是慢，再在春樱、夏汐、秋檀、冬霜里挑一组对得上的。四季不是按影片时间贴标签，而是按镜头情绪贴标签，同一条片子里可以混用两组。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">2</span>
+          <div>
+            <h3>摹字定骨架，限制笔画</h3>
+            <p>中文摹字的关键是“减”。先把字形骨架定住，再删掉多余装饰，让春夏秋冬四组各自保留一种特征：细、亮、厚、净。骨架不统一的字幕，换多少个季度样式也还是散的。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">3</span>
+          <div>
+            <h3>排布行距与安全区</h3>
+            <p>横向留出左右 8% 安全区，纵向底部留出 10% 的字幕带。四季主题的字幕大多落在 16:9 画面的下三分之一，冬霜组可以再下压 2%，但要避开进度条与台标。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">4</span>
+          <div>
+            <h3>校对时间轴与停顿</h3>
+            <p>把每一句的入场、停留、出场分别标好，再回头核对断句位置。长句拆成两行时，第二行不要压到下一句的入场点，留出至少两个字的缓冲，读起来才不赶。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="table" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">03 / 参数对照</span>
+      <h2>四季字幕样式参数对照</h2>
+      <p>下表把四组主题的核心参数放在一起，方便在剪辑软件里逐项比对。数值以 1080p 画面为基准，导出 4K 时统一放大一倍即可。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption class="skip">四季字幕样式参数对照表</caption>
+        <thead>
+          <tr>
+            <th scope="col">主题</th>
+            <th scope="col">字形摹写特征</th>
+            <th scope="col">字重</th>
+            <th scope="col">行距</th>
+            <th scope="col">出入场时长</th>
+            <th scope="col">适用段落</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>春樱</td>
+            <td>细笔画，末端微断口</td>
+            <td>Light</td>
+            <td>1.35</td>
+            <td>0.45s / 0.35s</td>
+            <td>开场、地点交代、轻对白</td>
+          </tr>
+          <tr>
+            <td>夏汐</td>
+            <td>描边淡青，轻微外发光</td>
+            <td>Medium</td>
+            <td>1.3</td>
+            <td>0.3s / 0.3s</td>
+            <td>高亮场、快节奏对话</td>
+          </tr>
+          <tr>
+            <td>秋檀</td>
+            <td>暖色墨感，保留顿挫</td>
+            <td>Semibold</td>
+            <td>1.5</td>
+            <td>0.6s / 0.5s</td>
+            <td>回忆、旁白、独白</td>
+          </tr>
+          <tr>
+            <td>冬霜</td>
+            <td>冷白骨感，几乎无描边</td>
+            <td>Regular</td>
+            <td>1.45</td>
+            <td>0.5s / 0.8s</td>
+            <td>静默镜头、长停顿段落</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="notes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">04 / 观察笔记</span>
+      <h2>四组主题在实际项目里的表现</h2>
+      <p>以下笔记来自参与中文字幕中文摹字四季样式测试的同学，记录了四组主题在真实片段里的体感差异。</p>
+    </div>
+    <div class="note-grid">
+      <div class="note a">
+        <h3>春樱组：最怕背景花哨</h3>
+        <p>细字重一旦碰上高密度花丛，就会和背景融在一起。后来把字幕整体下移三格，并给右侧留出十二个百分点，问题基本解决。细字不是不能用，是要给它一块干净的地方。</p>
+        <div class="who">林一点 <span>字幕排版</span></div>
+      </div>
+      <div class="note b">
+        <h3>夏汐组：亮度决定停留</h3>
+        <p>夏天镜头越亮，字幕停留的余量就越小。高亮场的对白我把停留时间缩短了约百分之十二，并给字幕加了低透明外发光，观众反馈比之前清楚得多，也不抢人物。</p>
+        <div class="who">周屿舟 <span>后期剪辑</span></div>
+      </div>
+      <div class="note c">
+        <h3>秋檀组：慢下来才有味道</h3>
+        <p>旁白段落用秋檀，最大的收获是敢“等”。淡入拉长到零点六秒，观众真的会把注意力交给文字。长句拆两行后，第二行少两三个字，整块字幕的重量就稳住了。</p>
+        <div class="who">陈归季 <span>纪录片编导</span></div>
+      </div>
+      <div class="note d">
+        <h3>冬霜组：留白是内容</h3>
+        <p>静默镜头不再硬加字幕，只在关键节点放三到六个字，中间留出接近三秒的纯画面。一开始担心信息不足，实际看下来，正是这些空白让冬天的感受立了起来。</p>
+        <div class="who">苏砚白 <span>字幕统筹</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">05 / 常见问题</span>
+      <h2>关于中文字幕中文摹字四季的问答</h2>
+      <p>把评审时被问到最多的问题整理在这里，点击标题即可展开查看。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>四季主题是不是必须按春夏秋冬顺序使用？</summary>
+        <div class="answer">
+          <p>不需要。四季主题服务的是镜头情绪，而不是日历顺序。同一个项目里可以先用冬霜做开场静默，再用春樱回到轻快的日常，中间穿插秋檀的旁白。</p>
+          <p>真正需要保持一致的，是同一段落内部的字形骨架与行距节奏；跨段落切换主题时，给一个明显的停顿，观众就能跟上。</p>
+        </div>
+      </details>
+      <details>
+        <summary>没有专业字体，也能做出中文摹字的效果吗？</summary>
+        <div class="answer">
+          <p>可以。选择一款骨架清晰的无衬线字体，把字重、字距、描边分层控制，再配合季节样式的出入场时长，就能拿到八成的观感。</p>
+          <p>中文摹字的核心是“减”而不是“加”，先把多余装饰删掉，再谈细节。</p>
+        </div>
+      </details>
+      <details>
+        <summary>夏季高亮画面与冬霜极简画面，字幕颜色应该怎么定？</summary>
+        <div class="answer">
+          <p>夏汐组建议用低透明度深青描边加轻微外发光，字色仍保持接近白色，避免和暖色背景抢眼。</p>
+          <p>冬霜组反过来，描边越淡越好，字色取冷白，靠位置和下移量取胜。两组都要保证与背景的对比度可读。</p>
+        </div>
+      </details>
+      <details>
+        <summary>一句台词太长，应该拆行还是缩短停留？</summary>
+        <div class="answer">
+          <p>优先拆行。每屏最多两行，第二行略短，读起来更舒服。缩短停留会让观众来不及读完，尤其是秋檀组的慢旁白。</p>
+          <p>拆行时把断句点放在语意停顿处，并给下一句留出至少两个字的缓冲时间。</p>
+        </div>
+      </details>
+      <details>
+        <summary>这些样式能直接用在短剧和纪录长片里吗？</summary>
+        <div class="answer">
+          <p>参数是通用的，节奏需要按片型微调。短剧节奏快，可以整体压缩出入场时长；纪录长片偏慢，秋檀与冬霜组可以适当拉长淡入淡出。</p>
+          <p>建议先挑一段三分钟片段试排，确认体感后再铺到全片。</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>把你的四季字幕样例放进同一套对照里</h2>
+        <p>如果你也在做中文字幕中文摹字的季节实验，欢迎把成片里的三到五个镜头截图，标注使用的主题与参数，加入下一轮对照。我们会在更新时把新样例补进四季主题列表。</p>
+      </div>
+      <div>
+        <button class="btn btn-primary" id="joinBtn">投稿你的四季样例</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>中文字幕中文字摹四季</h4>
+        <p style="font-size:.92rem;margin:0">一组按季节组织的字幕样式研究，涵盖春樱、夏汐、秋檀、冬霜四组中文摹字方案，供字幕排版、后期剪辑与短片创作对照参考。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#seasons">四季主题</a></li>
+          <li><a href="#rhythm">字号节奏</a></li>
+          <li><a href="#table">参数对照</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li><a href="#seasons">春樱字幕样式</a></li>
+          <li><a href="#seasons">夏汐高亮字幕</a></li>
+          <li><a href="#seasons">秋檀旁白字幕</a></li>
+          <li><a href="#seasons">冬霜留白字幕</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 中文字幕中文字摹四季 · 字幕样式研究组</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "中文字幕中文字摹四季",
+  "url": "https://example.com/",
+  "description": "中文字幕中文字摹四季，围绕春樱、夏汐、秋檀、冬霜四个主题，呈现字幕样式示意、季节字幕排版逻辑与可复用的字幕对照样例。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "字幕样式研究组"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "四季主题是不是必须按春夏秋冬顺序使用？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不需要。四季主题服务的是镜头情绪，而不是日历顺序，可以在同一项目中混用不同季节样式。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "没有专业字体，也能做出中文摹字的效果吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。选择骨架清晰的无衬线字体，控制字重、字距与描边，再匹配合适的出入场时长即可。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "一句台词太长，应该拆行还是缩短停留？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "优先拆行，每屏最多两行，第二行略短，并在语意停顿处断句。"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('search');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var textOk = !q || card.dataset.title.toLowerCase().indexOf(q) !== -1 || card.textContent.toLowerCase().indexOf(q) !== -1;
+      if(catOk && textOk){
+        card.classList.remove('hidden');
+        visible++;
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+    if(q && visible === 0){
+      showToast('没有匹配“' + searchInput.value + '”的四季字幕条目');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.querySelector('.n');
+      var n = parseInt(box.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      box.textContent = liked ? (n + 1) : (n - 1);
+      showToast(liked ? '已点赞这张四季字幕样式' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); })
+        .catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast(okMsg); } catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(location.href, '链接已复制到剪贴板');
+      btn.classList.add('copied');
+      btn.textContent = '✓ 已复制';
+      setTimeout(function(){ btn.classList.remove('copied'); btn.textContent = '⧉ 复制'; }, 1600);
+    });
+  });
+
+  /* 投稿入口 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    copyText(location.href, '投稿链接已复制，请附上截图与主题参数');
+  });
+
+  /* FAQ 单开（可选：像手风琴一样收起其他） */
+  var details = Array.prototype.slice.call(document.querySelectorAll('.faq details'));
+  details.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        details.forEach(function(other){ if(other !== d) other.open = false; });
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
